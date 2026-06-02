@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial,sans-serif;background:#0a0f1f;color:white}
+nav{display:flex;justify-content:space-between;padding:20px}
+.hero{height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(135deg,#0a0f1f,#1d1145)}
+h1{font-size:3rem;color:#00f5ff;text-shadow:0 0 15px #00f5ff}
+button{margin:10px;padding:12px 20px;border:none;border-radius:25px;background:#9d4edd;color:white}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;padding:40px}
+.card{padding:30px;background:rgba(255,255,255,.08);border-radius:15px;text-align:center}
+.stats{display:flex;justify-content:space-around;padding:40px;flex-wrap:wrap}
+footer{text-align:center;padding:20px}
